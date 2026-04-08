@@ -7,6 +7,8 @@ updates:
       day: sunday
     open-pull-requests-limit: 3
     rebase-strategy: disabled
+    cooldown:
+      default-days: 7       # Wait 7 days for all releases
 
   - package-ecosystem: npm
     directory: /cli
@@ -15,6 +17,8 @@ updates:
       day: sunday
     open-pull-requests-limit: 3
     rebase-strategy: disabled
+    cooldown:
+      default-days: 7       # Wait 7 days for all releases
 
   - package-ecosystem: github-actions
     directory: /
@@ -23,3 +27,5 @@ updates:
       day: sunday
     open-pull-requests-limit: 3
     rebase-strategy: disabled
+    cooldown:
+      default-days: 7       # Wait 7 days for all releases
